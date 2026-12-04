@@ -63,6 +63,7 @@
 * **[SkyKit](https://skykit.blue/)** : Check out your Bluesky user stats
 * **[SkyWatch](https://github.com/gxjansen/SkyWatch)** : Analytics & management tool for the accounts you follow
 * **[Bluesky Wrapped MadebyOlof](https://blueskywrapped.madebyolof.com/)** : A shareable year-in-review of your top posts, activity, and interactions; no login needed
+* **[TheBlue Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026)** : A 2026-so-far recap of your connected Bluesky account, with top posts, favorite hashtags and a creator archetype; free after sign-in
 
 ## Other Lists
 
