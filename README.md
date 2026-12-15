@@ -34,6 +34,7 @@
 * **[SkeetDeck (TweetDeck Clone)](https://tokimekibluesky.vercel.app/login)**
 * **[GreySky (Mobile Client)](https://graysky.app)**
 * **[SkyFeed](https://skyfeed.app)**
+* **[Veto (Read-only web client)](https://ve2.app/)**
 
 ## Feeds
 ###
