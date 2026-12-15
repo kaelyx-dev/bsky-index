@@ -34,7 +34,7 @@
 * **[SkeetDeck (TweetDeck Clone)](https://tokimekibluesky.vercel.app/login)**
 * **[GreySky (Mobile Client)](https://graysky.app)**
 * **[SkyFeed](https://skyfeed.app)**
-* **[Veto (Read-only web client)](https://ve2.app/)**
+* **[Veto (Read-only web client)](https://ve2.app/)** (AI)
 
 ## Feeds
 ###
@@ -56,7 +56,7 @@
 * **[Polls](https://poll.blue)** : Create a poll on Bsky
 * **[Link](https://bsky.link)** : Embed BSky Links
 * **[pSky](https://github.com/ianklatzco/psky.app/)** : p(review)sky url previewer
-* **[Kotohiko](https://kotohiko.com)** : Forwards your X posts to Bluesky automatically, with threads, images, and videos
+* **[Kotohiko](https://kotohiko.com)** : Forwards your X posts to Bluesky automatically, with threads, images, and videos (AI)
 
 ## Analytics
 ###
@@ -65,7 +65,7 @@
 * **[SkyKit](https://skykit.blue/)** : Check out your Bluesky user stats
 * **[SkyWatch](https://github.com/gxjansen/SkyWatch)** : Analytics & management tool for the accounts you follow
 * **[Bluesky Wrapped MadebyOlof](https://blueskywrapped.madebyolof.com/)** : A shareable year-in-review of your top posts, activity, and interactions; no login needed
-* **[TheBlue Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026)** : A 2026-so-far recap of your connected Bluesky account, with top posts, favorite hashtags and a creator archetype; free after sign-in
+* **[TheBlue Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026)** : A 2026-so-far recap of your connected Bluesky account, with top posts, favorite hashtags and a creator archetype; free after sign-in (AI)
 
 ## Other Lists
 
