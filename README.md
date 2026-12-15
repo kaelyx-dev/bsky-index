@@ -68,6 +68,13 @@
 
 * https://github.com/fishttp/awesome-bluesky
 
+## Contribution and AI Policy
+Pull Requests are welcome. If there is significant AI usage please mark your addition appropriately and mention so in the Pull Request Message. If you don't specify and your addition appears to have significant AI development, your addition might be marked as such by the repository owner. Thank you for your cooperation and understanding.
+Example:
+```
+**[Example1](https://example1.tld)** : Does a thing on bluesky (AI)
+```
+
 
 ## Star History
 
