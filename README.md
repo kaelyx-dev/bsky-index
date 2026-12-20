@@ -57,6 +57,7 @@
 * **[Link](https://bsky.link)** : Embed BSky Links
 * **[pSky](https://github.com/ianklatzco/psky.app/)** : p(review)sky url previewer
 * **[Kotohiko](https://kotohiko.com)** : Forwards your X posts to Bluesky automatically, with threads, images, and videos (AI)
+* **[Save to TheNote.app](https://thenote.app/bsky)** : Chat bot that saves a Bluesky post or a whole thread to your notes; send the post to @save.thenote.app via chat (AI)
 
 ## Analytics
 ###
