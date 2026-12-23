@@ -58,6 +58,7 @@
 * **[pSky](https://github.com/ianklatzco/psky.app/)** : p(review)sky url previewer
 * **[Kotohiko](https://kotohiko.com)** : Forwards your X posts to Bluesky automatically, with threads, images, and videos (AI)
 * **[Save to TheNote.app](https://thenote.app/bsky)** : Chat bot that saves a Bluesky post or a whole thread to your notes; send the post to @save.thenote.app via chat (AI)
+* **[KiezCoins](https://kiezcoins.de/en/crossposting)** : Free iPhone and web app that cross-posts a post to Bluesky, Mastodon, Instagram, Facebook, LinkedIn and Telegram (AI)
 
 ## Analytics
 ###
