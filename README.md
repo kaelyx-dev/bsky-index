@@ -59,6 +59,7 @@
 * **[Kotohiko](https://kotohiko.com)** : Forwards your X posts to Bluesky automatically, with threads, images, and videos (AI)
 * **[Save to TheNote.app](https://thenote.app/bsky)** : Chat bot that saves a Bluesky post or a whole thread to your notes; send the post to @save.thenote.app via chat (AI)
 * **[KiezCoins](https://kiezcoins.de/en/crossposting)** : Free iPhone and web app that cross-posts a post to Bluesky, Mastodon, Instagram, Facebook, LinkedIn and Telegram (AI)
+* **[PlanVortex Character Counter](https://planvortex.com/en/tools/character-counter)** : Checks whether a post fits both of Bluesky's limits, 300 graphemes and 3,000 bytes, before you post it. Free and needs no login; the text stays in your browser (AI)
 
 ## Analytics
 ###
